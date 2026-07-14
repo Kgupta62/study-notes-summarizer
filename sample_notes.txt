@@ -1,0 +1,21 @@
+The Cell — Biology Study Notes
+
+The cell is the basic structural and functional unit of all living organisms. Everything that is alive, from a single-celled bacterium to a giant blue whale, is built from cells. Robert Hooke first observed and named cells in 1665 while looking at a slice of cork under a simple microscope, and later work by Schleiden, Schwann, and Virchow led to the Cell Theory. The three core ideas of the Cell Theory are: (1) all living things are made of one or more cells, (2) the cell is the smallest unit of life, and (3) all cells arise from pre-existing cells through division.
+
+Cells fall into two broad categories: prokaryotic and eukaryotic. Prokaryotic cells, such as bacteria and archaea, are small and relatively simple. They lack a true membrane-bound nucleus, so their genetic material floats freely in a region called the nucleoid. They also lack most membrane-bound organelles. Eukaryotic cells, found in animals, plants, fungi, and protists, are larger and more complex. Their DNA is enclosed within a nucleus, and they contain many specialized organelles that divide labor within the cell. A quick way to remember the difference: "pro" = before the nucleus, "eu" = true nucleus.
+
+Key organelles and their functions:
+
+- Nucleus: Often called the control center of the cell. It stores DNA and directs activities such as growth, metabolism, and reproduction. It is surrounded by a double membrane called the nuclear envelope, which has pores that allow materials to pass in and out.
+- Mitochondria: The "powerhouse" of the cell. They carry out cellular respiration, converting glucose and oxygen into ATP, the energy currency the cell uses. They have their own DNA and a folded inner membrane (cristae) that increases surface area for energy production.
+- Ribosomes: Tiny structures responsible for protein synthesis. They read messenger RNA and assemble amino acids into proteins. Ribosomes can float freely in the cytoplasm or attach to the rough endoplasmic reticulum.
+- Endoplasmic reticulum (ER): A network of membranes. Rough ER (studded with ribosomes) helps build proteins; smooth ER makes lipids and helps detoxify substances.
+- Golgi apparatus: Modifies, packages, and ships proteins and lipids to their destinations, like a post office.
+- Chloroplasts (plant cells only): Contain chlorophyll and carry out photosynthesis, turning sunlight, water, and carbon dioxide into glucose.
+- Vacuoles: Storage sacs. Plant cells usually have one large central vacuole that maintains turgor pressure.
+
+The cell membrane (also called the plasma membrane) surrounds every cell. It is made of a phospholipid bilayer with embedded proteins, described by the fluid mosaic model. The membrane is selectively permeable, meaning it controls what enters and leaves the cell. Small molecules can move across by diffusion, while larger or charged particles need transport proteins or active transport that uses energy. Plant cells and bacteria also have a rigid cell wall outside the membrane for extra support and protection.
+
+Cell division allows organisms to grow, repair damaged tissue, and reproduce. Mitosis produces two genetically identical daughter cells and is used for growth and repair. Its stages are prophase, metaphase, anaphase, and telophase (often remembered as PMAT), followed by cytokinesis, which splits the cytoplasm. Meiosis is a special type of division that produces gametes (sperm and egg cells) with half the normal number of chromosomes, ensuring genetic variation in offspring.
+
+Quick summary: cells are the building blocks of life, organized as either simple prokaryotes or complex eukaryotes. Membrane-bound organelles handle specialized jobs, the cell membrane guards the boundary, and division keeps life going across generations.
